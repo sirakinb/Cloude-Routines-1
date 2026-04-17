@@ -1,0 +1,33 @@
+{
+  "routine": "morning-rag-brief",
+  "folderId": "1Gkm_170R0M5HXpYGL0oSMzaAmDtL9K9R",
+  "lastRunAt": "2026-04-17",
+  "processed": [
+    {
+      "id": "1mlvqMpHTfaJDajvf9_pMzi3DEF6JJ7TDgotPFPJjXgI",
+      "title": "Temi + Aki meeting",
+      "modifiedTime": "2025-03-23T20:55:08.965Z",
+      "processedAt": "2026-04-17"
+    },
+    {
+      "id": "12qlNEtpx6ak9qEyA67R-oPky5WJ7TZy1Mgqqpd0oqs4",
+      "title": "Akinyemi Bajulaiye's Personal Meeting Room",
+      "modifiedTime": "2025-03-24T01:11:41.107Z",
+      "processedAt": "2026-04-17",
+      "mergedWith": ["1KW6HpEgLQFDZ_Yh9YzcHpzVitffsFv-PEAHSzLCthZw"]
+    },
+    {
+      "id": "1KW6HpEgLQFDZ_Yh9YzcHpzVitffsFv-PEAHSzLCthZw",
+      "title": "Akinyemi Bajulaiye's Personal Meeting Room",
+      "modifiedTime": "2025-03-24T15:45:24.379Z",
+      "processedAt": "2026-04-17",
+      "mergedWith": ["12qlNEtpx6ak9qEyA67R-oPky5WJ7TZy1Mgqqpd0oqs4"]
+    },
+    {
+      "id": "1_BCLi0KgSlcJX4GiQzBW-qdWLxDvD8SAZ_QnO6E8L9g",
+      "title": "Tyrone + Aki meeting",
+      "modifiedTime": "2025-03-29T18:25:27.284Z",
+      "processedAt": "2026-04-17"
+    }
+  ]
+}
